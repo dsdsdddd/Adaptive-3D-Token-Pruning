@@ -2,10 +2,6 @@
 
 Supporting repository for **Adaptive 3D Visual Token Pruning via Importance Prediction and Weighted Spectral Entropy**.
 
-## Release scope
-
-This is a **partial public release**, not the full implementation. It contains general-purpose inference accounting utilities and their standalone tests. The importance predictor, weighted spectral-entropy budget policy, object selection implementation, training pipeline, checkpoints, datasets, and precomputed features are **not included**. This repository cannot train or reproduce the full method on its own.
-
 ## Overview
 
 The research studies question-conditioned object-level visual input compression for 3D scene question answering, using Chat-Scene with a Tiny-Vicuna-1B language backbone. Importance prediction determines object priority, while importance-weighted spectral entropy regulates the retention budget. Evaluation focuses on ScanQA and SQA3D.
