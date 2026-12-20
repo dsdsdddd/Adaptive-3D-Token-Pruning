@@ -39,6 +39,3 @@ FLOPs are analytical estimates of dense GQA/SwiGLU decoder prefill operations, n
 
 Third-party code, datasets, model weights, and features are not redistributed here. Obtain them from their respective providers and follow their terms.
 
-## Availability
-
-Core research code and model checkpoints are not publicly released in this repository. No future release date is committed. This page does not claim journal acceptance or publication.
